@@ -2,7 +2,7 @@
 
 /*
 Paleta de cores
-Verde: #49a09d
+Rosa: #c92577
 Lilas: #5f2c82
 */
 
@@ -32,7 +32,7 @@ section#login {
     transform: translate(-50%, -50%);
     background-color: white;
     width: 250px;
-    height: 500px;
+    height: 515px;
     border-radius: 20px;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.445);
     overflow: hidden;
@@ -55,6 +55,61 @@ section#login > div#formulario {
     padding: 10px;
 }
 
+div#formulario > h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
 div#formulario > p {
+    font-size: 0.8em;
+}
+
+div.campo {
+    background-color: #c92577;
+    height: 40px;
+    border-radius: 5px;
+    margin: 5px 0px;
+}
+
+label {
+    display: none;
+}
+
+input[type=submit]{
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: #5f2c82;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+input[type=submit]:hover {
+    background-color: #331149;
+    cursor: pointer;
+}
+
+a.botao{
+    display: block;
+    text-align: center;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    padding-top: 5px;
+    margin-top: 5px;
+    background-color: white;
+    color: #2e034b;
+    border: 1px solid #331149;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+a.botao:hover{
+    background-color: #9c58c9;
+}
+
+a.botao > i {
     font-size: 0.8em;
 }
